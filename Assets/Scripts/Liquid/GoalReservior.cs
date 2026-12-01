@@ -35,6 +35,8 @@ public class GoalReservoir : MonoBehaviour
     private float holdTimer;
     private float settleTimer;
 
+    private float waitTimer;
+
     public int WaterInside
     {
         get
@@ -54,10 +56,7 @@ public class GoalReservoir : MonoBehaviour
 
     void Start()
     {
-        if (slingshot != null)
-        {
-            birdRb = slingshot.GetComponent<Rigidbody2D>();
-        }
+        if (slingshot == null) slingshot = FindAnyObjectByType<Slingshot>();
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -107,6 +106,7 @@ public class GoalReservoir : MonoBehaviour
 
     void Update()
     {
+
         if (Finished)
             return;
 
@@ -158,9 +158,14 @@ public class GoalReservoir : MonoBehaviour
 
         if (outOfShots || notEnoughWaterLeft)
         {
-            settleTimer += Time.deltaTime;
 
-            if (settleTimer >= settleTime)
+            waitTimer += Time.deltaTime;
+
+            bool still = notEnoughWaterLeft || WaterFlow.IsStill(waterTag, 0.35f, 0.03f);
+
+            settleTimer = still ? settleTimer + Time.deltaTime : 0f;
+
+            if (settleTimer >= 1f || waitTimer >= 5f) 
             {
                 // Using every shot takes precedence over the water check.
                 LoseReason = outOfShots
@@ -172,6 +177,7 @@ public class GoalReservoir : MonoBehaviour
         else
         {
             settleTimer = 0f;
+            waitTimer = 0f;
         }
     }
 

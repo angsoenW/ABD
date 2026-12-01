@@ -127,7 +127,8 @@ public class BirdLoadout : MonoBehaviour
         {
             if (hitSomething) timeSinceHit += Time.deltaTime;
             bool autoTime = Current.autoExplodeDelay > 0f && hitSomething && timeSinceHit >= Current.autoExplodeDelay;
-            if (ClickPressed() || autoTime) Explode();
+            bool stopped = rb.linearVelocity.magnitude <= slingshot.stopSpeed && hitSomething;
+            if (ClickPressed() || autoTime || stopped) Explode();
         }
 
         wasFlying = flying;
