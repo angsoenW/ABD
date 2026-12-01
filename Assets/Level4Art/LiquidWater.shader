@@ -4,6 +4,7 @@
 //   - Lighter near the surface, deeper blue further down
 //   - Bright line along the top surface, light (not dark) rim
 //   - Bubbles drifting up inside deeper water (procedural: no texture needed)
+//   - Contaminated water: drops tinted pink/purple/red are drawn in the "Contaminated Water" colours
 // Works in URP (it is a UI shader drawn on MetaballWater's full-screen image).
 Shader "UI/LiquidWater"
 {
@@ -34,6 +35,15 @@ Shader "UI/LiquidWater"
         _BubbleScale ("Bubble Grid (cells per screen height)", Range(4, 60)) = 22
         _BubbleSize ("Bubble Size", Range(0.1, 0.9)) = 0.45
         _BubbleSpeed ("Bubble Rise Speed", Range(0, 2)) = 0.35
+
+        [Header(Contaminated Water)]
+        _ContamDetect ("Detect Strength (raise if tinted drops stay blue)", Range(0.5, 10)) = 3
+        _ContamColor ("Contaminated Shallow Color", Color) = (0.62, 0.95, 0.18, 0.8)
+        _ContamDeepColor ("Contaminated Deep Color", Color) = (0.27, 0.62, 0.06, 0.92)
+        _ContamRimColor ("Contaminated Rim Color", Color) = (0.82, 1, 0.55, 1)
+        _ContamSurfaceColor ("Contaminated Surface Color", Color) = (0.9, 1, 0.65, 1)
+        _ContamBubbleColor ("Contaminated Bubble Color", Color) = (0.92, 1, 0.7, 0.85)
+        _ContamBubbleDensity ("Contaminated Bubble Density", Range(0, 1)) = 0.5
     }
 
     SubShader
@@ -60,6 +70,8 @@ Shader "UI/LiquidWater"
             float _Cutoff, _Softness, _MergePixels, _DepthPixels, _DropColorAmount, _RimWidth, _SurfaceThickness;
             float _BubbleDensity, _BubbleScale, _BubbleSize, _BubbleSpeed;
             float4 _WaterColor, _DeepColor, _RimColor, _SurfaceColor, _BubbleColor;
+            float _ContamDetect, _ContamBubbleDensity;
+            float4 _ContamColor, _ContamDeepColor, _ContamRimColor, _ContamSurfaceColor, _ContamBubbleColor;
 
             v2f vert (appdata v)
             {
@@ -77,7 +89,8 @@ Shader "UI/LiquidWater"
             float4 Field(float2 uv)
             {
                 float2 r = _MainTex_TexelSize.xy * _MergePixels;
-                float4 sum = tex2D(_MainTex, uv) * 0.2;
+                float4 raw = tex2D(_MainTex, uv);
+                float4 sum = raw * 0.2;
                 sum += tex2D(_MainTex, uv + float2( r.x,  0.0)) * 0.1;
                 sum += tex2D(_MainTex, uv + float2(-r.x,  0.0)) * 0.1;
                 sum += tex2D(_MainTex, uv + float2( 0.0,  r.y)) * 0.1;
@@ -86,7 +99,7 @@ Shader "UI/LiquidWater"
                 sum += tex2D(_MainTex, uv + r * float2(-0.707,  0.707)) * 0.1;
                 sum += tex2D(_MainTex, uv + r * float2( 0.707, -0.707)) * 0.1;
                 sum += tex2D(_MainTex, uv + r * float2(-0.707, -0.707)) * 0.1;
-                return sum;
+                return max(sum, raw);   // a lone drop keeps its own shape instead of being blurred away
             }
 
             // How much water one depth sample sees, 0..1. A soft ramp instead of a yes/no,
@@ -114,21 +127,30 @@ Shader "UI/LiquidWater"
                     depth += WaterAmount(i.uv + float2(0, texel.y * _DepthPixels * (k + 0.25 + jitter) / 8.0));
                 depth = smoothstep(0.0, 1.0, depth / 8.0);
 
+                float3 dropCol = saturate(s.rgb / max(a, 0.001));          // average colour of the drops here
+
+                // --- Contaminated water: drops tinted pink / purple / red (red higher than green) ---
+                // The tint is only a marker. The colours you actually see come from the
+                // "Contaminated Water" settings on the material, so you can pick any colour there.
+                float contam = saturate((dropCol.r - dropCol.g) * _ContamDetect);
+
                 float4 body = lerp(_WaterColor, _DeepColor, depth);
-                float3 dropCol = saturate(s.rgb / max(a, 0.001));          // keeps the foam from WaterDropVisual
+                body = lerp(body, lerp(_ContamColor, _ContamDeepColor, depth), contam);
                 float3 col = lerp(body.rgb, body.rgb * dropCol * 1.6, _DropColorAmount);
                 float alpha = body.a;
 
                 // --- Light rim around the edge (Where's My Water style, not a dark outline) ---
                 float core = smoothstep(_Cutoff, _Cutoff + _RimWidth, a);
-                col = lerp(_RimColor.rgb, col, core);
-                alpha = lerp(_RimColor.a, alpha, core);
+                float4 rimCol = lerp(_RimColor, _ContamRimColor, contam);
+                col = lerp(rimCol.rgb, col, core);
+                alpha = lerp(rimCol.a, alpha, core);
 
                 // --- Bright line on the top surface: no water a few pixels above ---
                 float above = Field(i.uv + float2(0, texel.y * _SurfaceThickness)).a;
                 float surface = 1.0 - smoothstep(_Cutoff, _Cutoff + _Softness, above);
-                col = lerp(col, _SurfaceColor.rgb, surface * _SurfaceColor.a);
-                alpha = max(alpha, surface * _SurfaceColor.a);
+                float4 surfCol = lerp(_SurfaceColor, _ContamSurfaceColor, contam);
+                col = lerp(col, surfCol.rgb, surface * surfCol.a);
+                alpha = max(alpha, surface * surfCol.a);
 
                 // --- Bubbles rising inside deeper water ---
                 float aspect = _MainTex_TexelSize.z / max(_MainTex_TexelSize.w, 1.0);
@@ -137,16 +159,20 @@ Shader "UI/LiquidWater"
                 float2 cell = floor(bp);
                 float2 f = frac(bp);
                 // (no branch here: fwidth must run for every pixel)
-                float hasBubble = step(Hash(cell), _BubbleDensity);
+                float hasBubble = step(Hash(cell), lerp(_BubbleDensity, _ContamBubbleDensity, contam));
                 float2 c = 0.3 + 0.4 * float2(Hash(cell + 1.7), Hash(cell + 3.1));
                 float r = _BubbleSize * 0.5 * (0.5 + 0.5 * Hash(cell + 5.3));
                 float d = length(f - c);
                 float w = max(fwidth(d) * 1.5, 0.01);
                 float ring = (1.0 - smoothstep(r - w, r + w, d))                // inside the outer edge
                            * smoothstep(r * 0.7 - w, r * 0.7 + w, d);           // outside the inner edge
-                float bubble = hasBubble * ring * smoothstep(0.35, 0.7, depth) * core;   // only in deeper water
-                col = lerp(col, _BubbleColor.rgb, bubble * _BubbleColor.a);
-                alpha = max(alpha, bubble * _BubbleColor.a);
+                // Clean water: bubbles only in deeper water. Contaminated water: bubbles all the way to the top,
+                // so it reads as different even for colour-blind players.
+                float bubbleArea = max(smoothstep(0.35, 0.7, depth), contam);
+                float bubble = hasBubble * ring * bubbleArea * core;
+                float4 bubbleCol = lerp(_BubbleColor, _ContamBubbleColor, contam);
+                col = lerp(col, bubbleCol.rgb, bubble * bubbleCol.a);
+                alpha = max(alpha, bubble * bubbleCol.a);
 
                 return float4(col, alpha * inside * i.color.a);
             }

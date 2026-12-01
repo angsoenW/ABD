@@ -88819,7 +88819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78ed4b198e6aef142bcca37be7c798fa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GoalReservoir
-  waterNeeded: 70
+  waterNeeded: 55
   waterTag: Water
   holdTime: 0.5
   slingshot: {fileID: 314727272}
@@ -539344,6 +539344,12 @@ MonoBehaviour:
     hotkeyNumber: 0
     worldHighlight: {fileID: 699807275}
     advanceOn: 2
+  useProgressiveHints: 0
+  counterSprite: {fileID: 0}
+  counterColor: {r: 1, g: 0.847, b: 0.353, a: 1}
+  counterTextColor: {r: 0.22, g: 0.16, b: 0.05, a: 1}
+  counterSize: 24
+  counterOffset: {x: 0, y: 0}
   outlineColor: {r: 1, g: 0.9, b: 0.1, a: 1}
   outlineThickness: 0.08
   pulseSpeed: 5

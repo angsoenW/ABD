@@ -49,6 +49,7 @@ public class BirdLoadout : MonoBehaviour
 
     bool exploded;
     bool hitSomething;
+    float stopped;
     float timeSinceHit;
     readonly List<Collider2D> hits = new List<Collider2D>();
     static Sprite circleSprite;
@@ -127,8 +128,14 @@ public class BirdLoadout : MonoBehaviour
         {
             if (hitSomething) timeSinceHit += Time.deltaTime;
             bool autoTime = Current.autoExplodeDelay > 0f && hitSomething && timeSinceHit >= Current.autoExplodeDelay;
-            bool stopped = rb.linearVelocity.magnitude <= slingshot.stopSpeed && hitSomething;
-            if (ClickPressed() || autoTime || stopped) Explode();
+            if (rb.linearVelocity.magnitude <= slingshot.stopSpeed && hitSomething)
+            {
+                stopped += Time.deltaTime;
+            } else
+            {
+                stopped = 0f;
+            }
+            if (ClickPressed() || autoTime || stopped == 1f) Explode();
         }
 
         wasFlying = flying;

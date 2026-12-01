@@ -266232,7 +266232,7 @@ Transform:
   m_GameObject: {fileID: 1854772169}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 12.61409, y: 0.74275005, z: 0}
+  m_LocalPosition: {x: 12.67, y: 0.74275005, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -266253,7 +266253,7 @@ MonoBehaviour:
   dropPrefab: {fileID: 2076637116424336911, guid: 04a148305ec99c04199c7cb15255624b, type: 3}
   maxDrops: 300
   fillOnStart: 1
-  areaSize: {x: 2.5, y: 1}
+  areaSize: {x: 2.4, y: 1}
   spacing: 0.15
   dropsPerSecond: 0
   pourVelocity: {x: 0, y: 0}

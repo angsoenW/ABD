@@ -147287,7 +147287,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 1.6710836, y: -3.3554294}
+  m_Offset: {x: 1.5789204, y: -3.3554294}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -147297,7 +147297,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.0079553, y: 0.8143239}
+  m_Size: {x: 1.7441158, y: 0.8143239}
   m_EdgeRadius: 0
 --- !u!1 &269244504
 GameObject:
@@ -147590,7 +147590,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Beware of the pink water! '
+  m_text: 'Beware of the water! '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
@@ -148052,7 +148052,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
@@ -343099,8 +343099,8 @@ MonoBehaviour:
   mainCamera: {fileID: 519420031}
   waterCamera: {fileID: 1040213627}
   waterTexture: {fileID: 8400000, guid: 2fb2004c3590a47a091c02f8ee26bcee, type: 2}
-  metaballMaterial: {fileID: 2100000, guid: 5be0f97ba1f1c49368ceb67dcbd4e835, type: 2}
-  sortingOrder: 5
+  metaballMaterial: {fileID: 2100000, guid: c18e631d0cbaff343b7cf598d8c644de, type: 2}
+  sortingOrder: -5
   resolutionScale: 1
 --- !u!4 &768035186
 Transform:
@@ -343543,6 +343543,57 @@ MonoBehaviour:
   outlineThickness: 0.08
   pulseSpeed: 5
   pulseAmount: 0.12
+--- !u!1 &1027069168
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1027069170}
+  - component: {fileID: 1027069169}
+  m_Layer: 0
+  m_Name: ContaminatedWaterPool 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1027069169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027069168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2af1fc9a85354bc09cd85b59f3d8da8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContaminatedWaterSpawner
+  dropPrefab: {fileID: 2076637116424336911, guid: 20789038385b04ccb821e484ff5596e0, type: 3}
+  maxDrops: 180
+  fillOnStart: 1
+  areaSize: {x: 2.1, y: 1.1}
+  spacing: 0.15
+  dropsPerSecond: 0
+  pourVelocity: {x: 0, y: 0}
+--- !u!4 &1027069170
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027069168}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.31, y: 2.69, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1040213624
 GameObject:
   m_ObjectHideFlags: 0
@@ -343823,10 +343874,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ContaminatedWaterSpawner
   dropPrefab: {fileID: 2076637116424336911, guid: 20789038385b04ccb821e484ff5596e0, type: 3}
-  maxDrops: 300
+  maxDrops: 180
   fillOnStart: 1
-  areaSize: {x: 2, y: 1}
-  spacing: 0.2
+  areaSize: {x: 2.1, y: 1.1}
+  spacing: 0.15
   dropsPerSecond: 0
   pourVelocity: {x: 0, y: 0}
 --- !u!4 &1124905556
@@ -343838,7 +343889,7 @@ Transform:
   m_GameObject: {fileID: 1124905554}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.22, y: 0.34, z: 0}
+  m_LocalPosition: {x: 1.2, y: 0.31, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -343876,8 +343927,8 @@ MonoBehaviour:
   dropPrefab: {fileID: 2076637116424336911, guid: 20789038385b04ccb821e484ff5596e0, type: 3}
   maxDrops: 300
   fillOnStart: 1
-  areaSize: {x: 2, y: 1}
-  spacing: 0.2
+  areaSize: {x: 2.1, y: 1.1}
+  spacing: 0.15
   dropsPerSecond: 0
   pourVelocity: {x: 0, y: 0}
 --- !u!4 &1316623747
@@ -343889,7 +343940,7 @@ Transform:
   m_GameObject: {fileID: 1316623745}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.1, y: 4.45, z: 0}
+  m_LocalPosition: {x: -2.06, y: 4.44, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -344316,57 +344367,6 @@ Transform:
   m_Children:
   - {fileID: 1379648362}
   - {fileID: 264461298}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1581108735
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1581108737}
-  - component: {fileID: 1581108736}
-  m_Layer: 0
-  m_Name: ContaminatedWaterPool 1
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1581108736
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1581108735}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a2af1fc9a85354bc09cd85b59f3d8da8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ContaminatedWaterSpawner
-  dropPrefab: {fileID: 2076637116424336911, guid: 20789038385b04ccb821e484ff5596e0, type: 3}
-  maxDrops: 300
-  fillOnStart: 1
-  areaSize: {x: 2, y: 1}
-  spacing: 0.2
-  dropsPerSecond: 0
-  pourVelocity: {x: 0, y: 0}
---- !u!4 &1581108737
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1581108735}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.32, y: 2.67, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1630470237
@@ -350926,7 +350926,7 @@ SceneRoots:
   - {fileID: 1622663773213642825}
   - {fileID: 757782301}
   - {fileID: 1124905556}
-  - {fileID: 1581108737}
+  - {fileID: 1027069170}
   - {fileID: 1316623747}
   - {fileID: 1040213628}
   - {fileID: 768035186}
