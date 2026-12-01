@@ -147553,7 +147553,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 400}
+  m_AnchoredPosition: {x: 0, y: 100}
   m_SizeDelta: {x: 600, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &455149294
@@ -147568,7 +147568,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5da7d77a24a7947378f330db75cab752, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PinkWaterWarningText
-  displayDuration: 2
+  displayDuration: 5
   fadeDuration: 1.5
 --- !u!114 &455149295
 MonoBehaviour:
@@ -147617,8 +147617,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -147776,7 +147776,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 8
+  orthographic size: 6
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -343533,6 +343533,12 @@ MonoBehaviour:
     hotkeyNumber: 0
     worldHighlight: {fileID: 371667808}
     advanceOn: 3
+  useProgressiveHints: 0
+  counterSprite: {fileID: 0}
+  counterColor: {r: 1, g: 0.847, b: 0.353, a: 1}
+  counterTextColor: {r: 0.22, g: 0.16, b: 0.05, a: 1}
+  counterSize: 24
+  counterOffset: {x: 0, y: 0}
   outlineColor: {r: 1, g: 0.9, b: 0.1, a: 1}
   outlineThickness: 0.08
   pulseSpeed: 5

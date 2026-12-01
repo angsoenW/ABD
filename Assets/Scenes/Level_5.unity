@@ -264871,14 +264871,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelHint
   steps:
-  - instructionText: 'Hint (1/2): Select the bOOOmB ball (click it below or press
-      3).'
+  - instructionText: Select the bOOOmB ball (click it below or press 3).
     uiCardTextMatch: bOOOmB
     hotkeyNumber: 3
     worldHighlight: {fileID: 0}
     advanceOn: 0
-  - instructionText: 'Hint (2/2): Shoot bOOOmB into the yellow target box above the
-      middle column!'
+  - instructionText: Shoot bOOOmB into the yellow target box above the middle column!
     uiCardTextMatch: 
     hotkeyNumber: 0
     worldHighlight: {fileID: 126533778}
@@ -264888,6 +264886,12 @@ MonoBehaviour:
     hotkeyNumber: 0
     worldHighlight: {fileID: 0}
     advanceOn: 3
+  useProgressiveHints: 1
+  counterSprite: {fileID: -2413806693520163455, guid: a8dea7ff9ea1b4d97a4fdfac58bd50bc, type: 3}
+  counterColor: {r: 1, g: 0.84705883, b: 0.3529412, a: 1}
+  counterTextColor: {r: 0.22, g: 0.16, b: 0.05, a: 1}
+  counterSize: 24
+  counterOffset: {x: 0, y: 0}
   outlineColor: {r: 1, g: 0.9, b: 0.1, a: 1}
   outlineThickness: 0.08
   pulseSpeed: 5
