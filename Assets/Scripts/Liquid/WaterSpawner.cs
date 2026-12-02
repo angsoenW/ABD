@@ -112,7 +112,7 @@ public class WaterSpawner : MonoBehaviour
     void OnDrawGizmosSelected()
     {
         int total = 0;
-        foreach (var s in FindObjectsByType<WaterSpawner>(FindObjectsSortMode.None)) total += s.ExpectedDrops;
+        foreach (var s in FindObjectsByType<WaterSpawner>()) total += s.ExpectedDrops;
 
         var goal = FindAnyObjectByType<GoalReservoir>();
         if (goal == null) return;

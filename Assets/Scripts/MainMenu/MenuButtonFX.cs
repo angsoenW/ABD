@@ -24,6 +24,8 @@ public class MenuButtonFX : MonoBehaviour,
     public float hoverTilt = 1.5f;               // degrees
     public float response = 14f;
 
+    [HideInInspector] public float baseScale = 1f;   // set by MenuLevelRowFitter so the whole button scales with the row
+
     Button button;
     bool hover, down, selected;
     float scale = 1f, lift, tilt;
@@ -78,7 +80,7 @@ public class MenuButtonFX : MonoBehaviour,
     void Apply()
     {
         if (visual == null) return;
-        visual.localScale = new Vector3(scale, scale, 1f);
+        visual.localScale = new Vector3(scale * baseScale, scale * baseScale, 1f);
         visual.anchoredPosition = basePos + new Vector2(0f, lift);
         visual.localRotation = Quaternion.Euler(0f, 0f, tilt);
     }

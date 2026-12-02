@@ -219,7 +219,7 @@ public class LevelUI : MonoBehaviour
         if (losePanel != null) losePanel.SetActive(true);
 
         // Immediately start pulsing the Restart button in LevelHUD
-        foreach (var pulse in FindObjectsByType<RestartButtonPulse>(FindObjectsSortMode.None))
+        foreach (var pulse in FindObjectsByType<RestartButtonPulse>())
         {
             pulse.StartPulsingNow();
         }
@@ -261,7 +261,7 @@ public class LevelUI : MonoBehaviour
 {
     bool hasHint = FindFirst<LevelHint>() != null;
 
-    foreach (var canvas in FindObjectsByType<Canvas>(FindObjectsSortMode.None))
+    foreach (var canvas in FindObjectsByType<Canvas>())
     {
         if (canvas.name != "LevelHUD")
             continue;

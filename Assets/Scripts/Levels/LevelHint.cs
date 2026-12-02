@@ -423,9 +423,7 @@ public class LevelHint : MonoBehaviour
         // Find the Hint button belonging to an
         // active LevelHUD Canvas.
         Button[] buttons =
-            FindObjectsByType<Button>(
-                FindObjectsSortMode.None
-            );
+            FindObjectsByType<Button>();
 
         Button bestButton = null;
         int bestSortingOrder = int.MinValue;
@@ -710,8 +708,7 @@ public class LevelHint : MonoBehaviour
         string lowerMatch = matchText.ToLower();
 
         foreach (TMP_Text text in
-            FindObjectsByType<TMP_Text>(
-                FindObjectsSortMode.None))
+            FindObjectsByType<TMP_Text>())
         {
             if (text.text == null ||
                 !text.text.ToLower().Contains(lowerMatch))
@@ -775,8 +772,7 @@ public class LevelHint : MonoBehaviour
         string lower = matchText.ToLower();
 
         foreach (Rigidbody2D rb in
-            FindObjectsByType<Rigidbody2D>(
-                FindObjectsSortMode.None))
+            FindObjectsByType<Rigidbody2D>())
         {
             if (rb.gameObject.activeInHierarchy &&
                 rb.name.ToLower().Contains(lower))
@@ -789,8 +785,7 @@ public class LevelHint : MonoBehaviour
     private bool AnyProjectileAirborne()
     {
         foreach (Rigidbody2D rb in
-            FindObjectsByType<Rigidbody2D>(
-                FindObjectsSortMode.None))
+            FindObjectsByType<Rigidbody2D>())
         {
             if (!rb.gameObject.activeInHierarchy ||
                 rb.bodyType != RigidbodyType2D.Dynamic)
@@ -871,8 +866,7 @@ public class LevelHint : MonoBehaviour
         Canvas hudCanvas = null;
 
         foreach (Canvas canvas in
-            FindObjectsByType<Canvas>(
-                FindObjectsSortMode.None))
+            FindObjectsByType<Canvas>())
         {
             if (canvas.name == "LevelHUD")
             {

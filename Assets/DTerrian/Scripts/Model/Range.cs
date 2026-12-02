@@ -49,6 +49,11 @@ namespace DTerrain
             }
         }
 
+        public override int GetHashCode()
+        {
+            return Min * 397 ^ Max;
+        }
+
         public static Range operator +(Range r, int a)
         {
             return new Range(r.Min + a, r.Max + a);
