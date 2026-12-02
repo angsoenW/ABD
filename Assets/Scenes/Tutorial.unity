@@ -529547,10 +529547,87 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 51d3fe83f72b90e47944a64db7e02c13, type: 3}
+--- !u!1 &2100000100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2100000101}
+  - component: {fileID: 2100000102}
+  m_Layer: 0
+  m_Name: Tutorial Snake
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2100000101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100000100}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -4.5, y: 5.4, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2100000102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100000100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aedcecd4d54181846844bc1407635bea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SnakePatrol
+  speed: 1.4
+  patrolDistance: 2
+  patrolAngle: 0
+  startPhase: 0.5
+  startMovingRight: 1
+  turnRadius: 0.297
+  segments: 8
+  segmentSpacing: 0.24300002
+  headRadius: 0.297
+  bodyRadius: 0.216
+  tailRadius: 0.094500005
+  wiggleAmplitude: 0.081
+  wiggleSpeed: 2.2
+  wiggleWavelength: 1.3
+  discSprite: {fileID: 21300000, guid: ceda8d56c559afc4989714dd23437921, type: 3}
+  tongueSprite: {fileID: 21300000, guid: d2f1a56a7efc3ae4e9798936c697ede6, type: 3}
+  pattern: 0
+  outlineColor: {r: 0.11764706, g: 0.23921569, b: 0.13333334, a: 1}
+  bodyColor: {r: 0.3882353, g: 0.7647059, b: 0.30588236, a: 1}
+  patternColor: {r: 0.24313726, g: 0.58431375, b: 0.23137255, a: 1}
+  highlightColor: {r: 0.6627451, g: 0.9019608, b: 0.4862745, a: 1}
+  tongueColor: {r: 0.9098039, g: 0.26666668, b: 0.3529412, a: 1}
+  outlineWidth: 0.045
+  sortingOrder: 2
+  eyeSize: 0.114750005
+  lookRange: 6
+  blinkInterval: {x: 2.5, y: 5}
+  tongueInterval: {x: 1.4, y: 3}
+  eatBird: 1
+  eatDuration: 0.95
+  eatShake: 0.12
+  mouthColor: {r: 0.47843137, g: 0.12156863, b: 0.18039216, a: 1}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 2100000101}
   - {fileID: 519420032}
   - {fileID: 6291651324301915083}
   - {fileID: 684482374}

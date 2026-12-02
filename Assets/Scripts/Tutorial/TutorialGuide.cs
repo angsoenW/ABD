@@ -52,9 +52,9 @@ public class TutorialGuide : MonoBehaviour
     public float panelWidth = 560f;
 
     // ---------------- Pages ----------------
-    enum Page { Welcome, Bird, Goal, Counter, Controls, Aim, Cancel, Shoot, MudExplain, MudPractice, Objective, Complete }
-    static readonly int[] StepOfPage = { 1, 2, 3, 4, 5, 6, 6, 7, 8, 8, 9, 9 };
-    const int StepCount = 9;
+    enum Page { Welcome, Bird, Goal, Counter, Controls, Snakes, Aim, Cancel, Shoot, MudExplain, MudPractice, Objective, Complete }
+    static readonly int[] StepOfPage = { 1, 2, 3, 4, 5, 6, 7, 7, 8, 9, 9, 10, 10 };
+    const int StepCount = 10;
 
     static bool IsPractice(Page p) => p == Page.Aim || p == Page.Cancel || p == Page.Shoot
                                    || p == Page.MudPractice || p == Page.Objective;
@@ -86,6 +86,7 @@ public class TutorialGuide : MonoBehaviour
 
     // ---------------- State ----------------
     Page page;
+    SnakePatrol snake;           // the demo snake in this scene (null = none)
     bool active;
     bool pausedByTutorial;
     bool blockPress;          // the current press started on the panel: keep the slingshot locked
@@ -169,6 +170,7 @@ public class TutorialGuide : MonoBehaviour
         slingshot.ResetProjectile();
         wasFlying = false;
 
+        snake = FindFirstObjectByType<SnakePatrol>();
         BuildUI();
         Tilemap.tilemapTileChanged += OnTilesChanged;
         active = true;
@@ -532,6 +534,10 @@ public class TutorialGuide : MonoBehaviour
                     title = "Restart & Menu";
                     body = "If too much water spills out of the level, you lose. Press <b>Restart</b> to try again, or <b>Menu</b> to leave. Press <b>R</b> to call your bird back.";
                     break;
+                case Page.Snakes:
+                    title = "Beware of snakes";
+                    body = "Snakes patrol some levels. If your bird touches one, the shot ends and the bird comes back. Time your shot to fly past.";
+                    break;
                 case Page.Aim:
                     title = "Try it: aim";
                     body = "Click and hold on the bird, then drag it back. The line shows where it will fly.";
@@ -558,7 +564,7 @@ public class TutorialGuide : MonoBehaviour
                     break;
                 default:   // Complete
                     title = "Tutorial complete!";
-                    body = "Great job! In Level 1, watch out for <b>snakes</b>: if your bird touches one, the shot ends.";
+                    body = "Great job! Level 1 is a gentle start. From Level 2 on, the <b>snakes</b> you just met are waiting.";
                     next = "Start Level 1";
                     showBack = false;
                     showSkip = false;
@@ -615,6 +621,9 @@ public class TutorialGuide : MonoBehaviour
                     FindHudButtons();
                     if (restartButton != null) targets.Add(new Target { ui = restartButton });   // the buttons carry their own text
                     if (menuButton != null) targets.Add(new Target { ui = menuButton });
+                    break;
+                case Page.Snakes:
+                    if (snake != null) targets.Add(Box(SnakeArea(snake), "Snake: don't touch"));
                     break;
                 case Page.Aim:
                     targets.Add(new Target { circle = true, center = bird, size = birdBox });
@@ -718,6 +727,19 @@ public class TutorialGuide : MonoBehaviour
     {
         float w = Mathf.Min(panelWidth, canvasRect.rect.width * 0.34f);
         if (Mathf.Abs(panel.sizeDelta.x - w) > 0.5f) panel.sizeDelta = new Vector2(w, panel.sizeDelta.y);
+    }
+
+    // World rectangle covering the whole patrol loop of a snake (for the highlight frame).
+    static Rect SnakeArea(SnakePatrol s)
+    {
+        float a = s.patrolAngle * Mathf.Deg2Rad;
+        Vector2 dir = new Vector2(Mathf.Cos(a), Mathf.Sin(a));
+        Vector2 start = s.transform.position;
+        Vector2 end = start + dir * s.patrolDistance;
+        float pad = s.turnRadius * 2f + s.headRadius + 0.4f;
+        Vector2 min = Vector2.Min(start, end) - Vector2.one * pad;
+        Vector2 max = Vector2.Max(start, end) + Vector2.one * pad;
+        return Rect.MinMaxRect(min.x, min.y, max.x, max.y);
     }
 
     static Target Box(Rect world, string label, bool labelLeft = false) =>

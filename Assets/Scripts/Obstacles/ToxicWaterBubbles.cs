@@ -106,9 +106,7 @@ public class ToxicWaterBubbles : MonoBehaviour
         contaminatedDrops.Clear();
 
         WaterContamination[] allDrops =
-            FindObjectsByType<WaterContamination>(
-                FindObjectsSortMode.None
-            );
+            FindObjectsByType<WaterContamination>();
 
         foreach (WaterContamination drop in allDrops)
         {

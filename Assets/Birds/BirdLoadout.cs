@@ -208,8 +208,7 @@ public class BirdLoadout : MonoBehaviour
             digger.holeRadius = normalRadius;
         }
 
-        var filter = new ContactFilter2D();
-        filter.NoFilter();
+        var filter = ContactFilter2D.noFilter;
         float reach = Current.explosionRadius * 1.5f;
         int count = Physics2D.OverlapCircle(center, reach, filter, hits);
         for (int i = 0; i < count; i++)
