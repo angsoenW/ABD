@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
@@ -36,6 +35,7 @@ public class GoalReservoir : MonoBehaviour
     private float settleTimer;
 
     private float waitTimer;
+    private int lastWaterInside;
 
     public int WaterInside
     {
@@ -56,7 +56,23 @@ public class GoalReservoir : MonoBehaviour
 
     void Start()
     {
-        if (slingshot == null) slingshot = FindAnyObjectByType<Slingshot>();
+        // A bird dragged in from the Project window (the prefab) never flies, so ignore it
+        // and use the bird that is actually in this scene.
+        if (slingshot != null && !slingshot.gameObject.scene.IsValid())
+            slingshot = null;
+
+        if (slingshot == null)
+            slingshot = FindAnyObjectByType<Slingshot>();
+
+        // Needed to tell whether the bird is still in the air. Without it the level
+        // is lost the moment the last bird is launched.
+        if (slingshot != null)
+            birdRb = slingshot.GetComponent<Rigidbody2D>();
+
+        if (slingshot == null)
+            Debug.LogWarning("[GoalReservoir] No Slingshot found, so the out-of-shots loss can't trigger.");
+        else if (birdRb == null)
+            Debug.LogWarning("[GoalReservoir] The Slingshot has no Rigidbody2D, so the bird's flight can't be tracked.");
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -106,7 +122,6 @@ public class GoalReservoir : MonoBehaviour
 
     void Update()
     {
-
         if (Finished)
             return;
 
@@ -156,16 +171,21 @@ public class GoalReservoir : MonoBehaviour
         bool notEnoughWaterLeft =
             WaterDrop.Alive < waterNeeded;
 
+        // More water reached the reservoir since last frame: the level is still making progress.
+        bool waterArriving = WaterInside > lastWaterInside;
+        lastWaterInside = WaterInside;
+
         if (outOfShots || notEnoughWaterLeft)
         {
-
-            waitTimer += Time.deltaTime;
+            // Safety net: only counts while no new water is arriving, so a long
+            // tunnel never gets cut off, but water that jiggles forever still ends the level.
+            waitTimer = waterArriving ? 0f : waitTimer + Time.deltaTime;
 
             bool still = notEnoughWaterLeft || WaterFlow.IsStill(waterTag, 0.35f, 0.03f);
 
             settleTimer = still ? settleTimer + Time.deltaTime : 0f;
 
-            if (settleTimer >= 1f || waitTimer >= 5f) 
+            if (settleTimer >= 1f || waitTimer >= 15f)
             {
                 // Using every shot takes precedence over the water check.
                 LoseReason = outOfShots
