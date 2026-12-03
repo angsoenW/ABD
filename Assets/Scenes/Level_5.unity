@@ -264875,23 +264875,21 @@ MonoBehaviour:
     uiCardTextMatch: bOOOmB
     hotkeyNumber: 3
     worldHighlight: {fileID: 0}
+    gateObject: {fileID: 0}
     advanceOn: 0
-  - instructionText: Shoot bOOOmB into the yellow target box above the middle column!
+  - instructionText: Shoot bOOOmB into the middle column and click anywhere to explode
+      it when it reaches the bottom!
     uiCardTextMatch: 
     hotkeyNumber: 0
     worldHighlight: {fileID: 126533778}
+    gateObject: {fileID: 0}
     advanceOn: 2
   - instructionText: Now carve the remaining path for the water to reach the goal!
     uiCardTextMatch: 
     hotkeyNumber: 0
     worldHighlight: {fileID: 0}
-    advanceOn: 3
-  useProgressiveHints: 1
-  counterSprite: {fileID: -2413806693520163455, guid: a8dea7ff9ea1b4d97a4fdfac58bd50bc, type: 3}
-  counterColor: {r: 1, g: 0.84705883, b: 0.3529412, a: 1}
-  counterTextColor: {r: 0.22, g: 0.16, b: 0.05, a: 1}
-  counterSize: 24
-  counterOffset: {x: 0, y: 0}
+    gateObject: {fileID: 0}
+    advanceOn: 1
   outlineColor: {r: 1, g: 0.9, b: 0.1, a: 1}
   outlineThickness: 0.08
   pulseSpeed: 5

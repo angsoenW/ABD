@@ -187,10 +187,10 @@ public class LevelUI : MonoBehaviour
             goal != null &&
             goal.LoseReason == GoalReservoir.LoseCause.OutOfShots;
 
-        SetResult(
+        SetResult(AppendHintTip(
             (outOfShots ? "You Ran Out of Shots!" : "Not Enough Water!")
             + "\nPress Enter to try again"
-        );
+        ));
 
         if (losePanel != null)
             losePanel.SetActive(true);
@@ -202,9 +202,9 @@ public class LevelUI : MonoBehaviour
         levelOver = true;
         levelWon = false;
 
-        SetResult(
+        SetResult(AppendHintTip(
             "You Lost!\nWater contaminated!\nPress Enter to try again"
-        );
+        ));
 
         if (losePanel != null)
             losePanel.SetActive(true);
@@ -215,14 +215,22 @@ public class LevelUI : MonoBehaviour
         if (levelOver) return; // Don't overwrite if the player already won
         levelOver = true;
         levelWon = false;
-        SetResult(customMessage);
+        SetResult(AppendHintTip(customMessage));
         if (losePanel != null) losePanel.SetActive(true);
 
         // Immediately start pulsing the Restart button in LevelHUD
-        foreach (var pulse in FindObjectsByType<RestartButtonPulse>())
+        foreach (var pulse in FindObjectsByType<RestartButtonPulse>(FindObjectsSortMode.None))
         {
             pulse.StartPulsingNow();
         }
+    }
+
+    string AppendHintTip(string message)
+    {
+        if (FindFirst<LevelHint>() == null)
+            return message;
+
+        return message + "\n<size=80%><color=#FFD84D>Stuck? Try using hints on your next try!</color></size>";
     }
 
     void SetResult(string message)
