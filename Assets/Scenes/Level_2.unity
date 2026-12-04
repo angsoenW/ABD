@@ -539698,22 +539698,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelHint
   steps:
-  - instructionText: Shoot the dirt beneath the red ball to drop it onto the yellow
+  - instructionText: Shoot the dirt beneath the yellow ball to drop it onto the yellow
       button and unlock the water gate!
     uiCardTextMatch: 
     hotkeyNumber: 0
     worldHighlight: {fileID: 699807275}
     gateObject: {fileID: 295145843}
     advanceOn: 3
-  - instructionText: Gate unlocked! Select the SnIpEr bird (click it below or press
+  - instructionText: Gate unlocked! Select the Dart frog (click it below or press
       2).
-    uiCardTextMatch: SnIpEr
+    uiCardTextMatch: Dart
     hotkeyNumber: 2
     worldHighlight: {fileID: 0}
     gateObject: {fileID: 0}
     advanceOn: 0
-  - instructionText: Shoot SnIpEr along the yellow path to carve a channel for the
-      water!
+  - instructionText: Shoot the Dart frog along the yellow path to carve a channel
+      for the water!
     uiCardTextMatch: 
     hotkeyNumber: 0
     worldHighlight: {fileID: 821763579}
