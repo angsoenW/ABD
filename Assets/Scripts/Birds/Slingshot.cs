@@ -80,7 +80,11 @@ public class Slingshot : MonoBehaviour
         Vector2 mouse = MouseWorld();
 
         if (MouseDown() && Vector2.Distance(mouse, rb.position) < 0.75f)
+        {
             isDragging = true;
+            Sfx.Play("stretch");
+        }
+            
 
         if (isDragging)
         {
@@ -111,6 +115,7 @@ public class Slingshot : MonoBehaviour
 
         rb.bodyType = RigidbodyType2D.Dynamic;
         SetVelocity(LaunchVelocity());
+        Sfx.Play("launch");
     }
 
     // Brings the projectile back once it has stopped, left the screen, or flown too long.

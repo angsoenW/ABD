@@ -161,6 +161,7 @@ public class LevelUI : MonoBehaviour
 
     public void ShowWin()
     {
+        Sfx.Play("win");
         levelOver = true;
         levelWon = true;
 
@@ -180,6 +181,7 @@ public class LevelUI : MonoBehaviour
     // Normal losing condition.
     public void ShowLose()
     {
+        Sfx.Play("lose");
         levelOver = true;
         levelWon = false;
 
@@ -199,6 +201,7 @@ public class LevelUI : MonoBehaviour
     // NEW: Contamination losing condition.
     public void ShowContaminationLose()
     {
+        Sfx.Play("lose");
         levelOver = true;
         levelWon = false;
 

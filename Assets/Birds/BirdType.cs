@@ -7,7 +7,7 @@ public class BirdType : ScriptableObject
 {
     [Header("Look")]
     public string displayName = "Normal";
-    public Color color = Color.white;
+    public Color color = Color.green;
     public float size = 1f;                      // multiplies the bird's normal scale
 
     [Header("Flight")]

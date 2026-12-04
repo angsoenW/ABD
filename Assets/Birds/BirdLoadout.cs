@@ -135,7 +135,7 @@ public class BirdLoadout : MonoBehaviour
             {
                 stopped = 0f;
             }
-            if (ClickPressed() || autoTime || stopped == 1f) Explode();
+            if (ClickPressed() || autoTime || stopped >= slingshot.stoppedTimeToReturn - 0.2f) Explode();
         }
 
         wasFlying = flying;
@@ -144,6 +144,7 @@ public class BirdLoadout : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (rb.bodyType == RigidbodyType2D.Dynamic) hitSomething = true;
+        Sfx.Play("thud", Mathf.Clamp01(collision.relativeVelocity.magnitude / 8f), 0.1f, 0.1f);
     }
 
     // ---------------- Picking ----------------
@@ -197,6 +198,7 @@ public class BirdLoadout : MonoBehaviour
 
     void Explode()
     {
+        Sfx.Play("explode");
         exploded = true;
         Vector2 center = rb.position;
 

@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 7165270800474693464}
   - component: {fileID: 4475261325856848357}
   - component: {fileID: 7354782956284365988}
+  - component: {fileID: 7782188705701839161}
   m_Layer: 0
   m_Name: Bird
   m_TagString: Untagged
@@ -88,8 +89,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 8614042680132950801, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  m_Color: {r: 0.49287373, g: 1, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -347,6 +348,51 @@ MonoBehaviour:
   showLastReleasePoint: 1
   releaseMarkerSize: 0.4
   releaseMarkerColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &7782188705701839161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128464898891662663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fb2f5b8666a19449a99da5a2acd458, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FrogVisual
+  idle:
+  - {fileID: 8614042680132950801, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -2974876908545000926, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 259094378619485321, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  croak:
+  - {fileID: -6662271271390002450, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -7981332299596159576, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 1906058389926479391, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 8119607315398725679, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  aim:
+  - {fileID: 5411099267832717612, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 3384498893871697415, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  fly:
+  - {fileID: 7590063218146134958, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 2606206521382549472, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  hit:
+  - {fileID: 6578271022354493590, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -4429942313415149864, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 1398748705022642289, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -4399954343949984710, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 435978757683973007, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  win:
+  - {fileID: 3779745633143814734, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -6320326453620962066, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -2885280786535364094, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: -8679399114087137353, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  - {fileID: 259556649029042873, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  lose:
+  - {fileID: -4429942313415149864, guid: c5cf82a6ac55b7c4791947a8d58374f9, type: 3}
+  framesPerSecond: 6
+  croakEvery: {x: 3, y: 6}
+  faceMovement: 1
+  landedSpeed: 0.2
 --- !u!1 &379364987129788850
 GameObject:
   m_ObjectHideFlags: 0

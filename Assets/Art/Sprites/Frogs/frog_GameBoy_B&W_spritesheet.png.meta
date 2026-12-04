@@ -1,0 +1,4500 @@
+fileFormatVersion: 2
+guid: c5cf82a6ac55b7c4791947a8d58374f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8990222642078034527
+    second: frog_GameBoy_B&W_spritesheet_0
+  - first:
+      213: -1311937858048670413
+    second: frog_GameBoy_B&W_spritesheet_1
+  - first:
+      213: 3137559131258292736
+    second: frog_GameBoy_B&W_spritesheet_2
+  - first:
+      213: -1218757590968189935
+    second: frog_GameBoy_B&W_spritesheet_3
+  - first:
+      213: 275267925381027989
+    second: frog_GameBoy_B&W_spritesheet_4
+  - first:
+      213: -6323395454552623406
+    second: frog_GameBoy_B&W_spritesheet_5
+  - first:
+      213: -2656197702725911454
+    second: frog_GameBoy_B&W_spritesheet_6
+  - first:
+      213: 2263175036421027480
+    second: frog_GameBoy_B&W_spritesheet_7
+  - first:
+      213: 3166555518335928744
+    second: frog_GameBoy_B&W_spritesheet_8
+  - first:
+      213: 7869930814552528730
+    second: frog_GameBoy_B&W_spritesheet_9
+  - first:
+      213: 5736085014560584529
+    second: frog_GameBoy_B&W_spritesheet_10
+  - first:
+      213: 1919072976012777847
+    second: frog_GameBoy_B&W_spritesheet_11
+  - first:
+      213: 9175463798590673928
+    second: frog_GameBoy_B&W_spritesheet_12
+  - first:
+      213: 300334021804431446
+    second: frog_GameBoy_B&W_spritesheet_13
+  - first:
+      213: 6102641071184281330
+    second: frog_GameBoy_B&W_spritesheet_14
+  - first:
+      213: -1597496969654431406
+    second: frog_GameBoy_B&W_spritesheet_15
+  - first:
+      213: -6986318190339068574
+    second: frog_GameBoy_B&W_spritesheet_16
+  - first:
+      213: 7219631537683969676
+    second: frog_GameBoy_B&W_spritesheet_17
+  - first:
+      213: 7824463605857319222
+    second: frog_GameBoy_B&W_spritesheet_18
+  - first:
+      213: 736087756316479730
+    second: frog_GameBoy_B&W_spritesheet_19
+  - first:
+      213: -7624447879969565313
+    second: frog_GameBoy_B&W_spritesheet_20
+  - first:
+      213: -5508604066741171633
+    second: frog_GameBoy_B&W_spritesheet_21
+  - first:
+      213: 1356551240822295612
+    second: frog_GameBoy_B&W_spritesheet_22
+  - first:
+      213: -1616053741628663455
+    second: frog_GameBoy_B&W_spritesheet_23
+  - first:
+      213: -196107021724130024
+    second: frog_GameBoy_B&W_spritesheet_24
+  - first:
+      213: 6215050363098137732
+    second: frog_GameBoy_B&W_spritesheet_25
+  - first:
+      213: -7190742504953282078
+    second: frog_GameBoy_B&W_spritesheet_26
+  - first:
+      213: 70954912049079115
+    second: frog_GameBoy_B&W_spritesheet_27
+  - first:
+      213: -2640896279912521460
+    second: frog_GameBoy_B&W_spritesheet_28
+  - first:
+      213: -2860752004611491263
+    second: frog_GameBoy_B&W_spritesheet_29
+  - first:
+      213: -2633282380053901284
+    second: frog_GameBoy_B&W_spritesheet_30
+  - first:
+      213: 6840953513857039839
+    second: frog_GameBoy_B&W_spritesheet_31
+  - first:
+      213: 8614042680132950801
+    second: frog_GameBoy_B&W_spritesheet_32
+  - first:
+      213: -2974876908545000926
+    second: frog_GameBoy_B&W_spritesheet_33
+  - first:
+      213: 259094378619485321
+    second: frog_GameBoy_B&W_spritesheet_34
+  - first:
+      213: -6662271271390002450
+    second: frog_GameBoy_B&W_spritesheet_35
+  - first:
+      213: -7981332299596159576
+    second: frog_GameBoy_B&W_spritesheet_36
+  - first:
+      213: 1906058389926479391
+    second: frog_GameBoy_B&W_spritesheet_37
+  - first:
+      213: 8119607315398725679
+    second: frog_GameBoy_B&W_spritesheet_38
+  - first:
+      213: 5411099267832717612
+    second: frog_GameBoy_B&W_spritesheet_39
+  - first:
+      213: 3384498893871697415
+    second: frog_GameBoy_B&W_spritesheet_40
+  - first:
+      213: 7590063218146134958
+    second: frog_GameBoy_B&W_spritesheet_41
+  - first:
+      213: 2606206521382549472
+    second: frog_GameBoy_B&W_spritesheet_42
+  - first:
+      213: 3779745633143814734
+    second: frog_GameBoy_B&W_spritesheet_43
+  - first:
+      213: -6320326453620962066
+    second: frog_GameBoy_B&W_spritesheet_44
+  - first:
+      213: -2885280786535364094
+    second: frog_GameBoy_B&W_spritesheet_45
+  - first:
+      213: -8679399114087137353
+    second: frog_GameBoy_B&W_spritesheet_46
+  - first:
+      213: 259556649029042873
+    second: frog_GameBoy_B&W_spritesheet_47
+  - first:
+      213: -296062137610455966
+    second: frog_GameBoy_B&W_spritesheet_48
+  - first:
+      213: -3552745544036479805
+    second: frog_GameBoy_B&W_spritesheet_49
+  - first:
+      213: -5479070758846230420
+    second: frog_GameBoy_B&W_spritesheet_50
+  - first:
+      213: -8327033010661385438
+    second: frog_GameBoy_B&W_spritesheet_51
+  - first:
+      213: -428070832362118512
+    second: frog_GameBoy_B&W_spritesheet_52
+  - first:
+      213: -4878731179955255975
+    second: frog_GameBoy_B&W_spritesheet_53
+  - first:
+      213: 3531329919668586142
+    second: frog_GameBoy_B&W_spritesheet_54
+  - first:
+      213: 2611043673831140796
+    second: frog_GameBoy_B&W_spritesheet_55
+  - first:
+      213: 8244796924471372105
+    second: frog_GameBoy_B&W_spritesheet_56
+  - first:
+      213: -4872092344906620242
+    second: frog_GameBoy_B&W_spritesheet_57
+  - first:
+      213: 5515494163099654557
+    second: frog_GameBoy_B&W_spritesheet_58
+  - first:
+      213: -2988118594466270009
+    second: frog_GameBoy_B&W_spritesheet_59
+  - first:
+      213: 1912003639359932792
+    second: frog_GameBoy_B&W_spritesheet_60
+  - first:
+      213: -7872714686532997381
+    second: frog_GameBoy_B&W_spritesheet_61
+  - first:
+      213: -4431508805313898908
+    second: frog_GameBoy_B&W_spritesheet_62
+  - first:
+      213: 7200938706008632068
+    second: frog_GameBoy_B&W_spritesheet_63
+  - first:
+      213: -8772271986629672481
+    second: frog_GameBoy_B&W_spritesheet_64
+  - first:
+      213: 7526113924457171598
+    second: frog_GameBoy_B&W_spritesheet_65
+  - first:
+      213: -7244925512068411322
+    second: frog_GameBoy_B&W_spritesheet_66
+  - first:
+      213: 2906035407092768765
+    second: frog_GameBoy_B&W_spritesheet_67
+  - first:
+      213: 6921458982027071547
+    second: frog_GameBoy_B&W_spritesheet_68
+  - first:
+      213: -4987471264123646971
+    second: frog_GameBoy_B&W_spritesheet_69
+  - first:
+      213: 7367041814736842738
+    second: frog_GameBoy_B&W_spritesheet_70
+  - first:
+      213: 2898865579097178234
+    second: frog_GameBoy_B&W_spritesheet_71
+  - first:
+      213: 1608758118579797084
+    second: frog_GameBoy_B&W_spritesheet_72
+  - first:
+      213: -5528090667530493834
+    second: frog_GameBoy_B&W_spritesheet_73
+  - first:
+      213: -3588036967868181435
+    second: frog_GameBoy_B&W_spritesheet_74
+  - first:
+      213: 4852471854124928136
+    second: frog_GameBoy_B&W_spritesheet_75
+  - first:
+      213: -8009059370793212833
+    second: frog_GameBoy_B&W_spritesheet_76
+  - first:
+      213: -1371850195129058623
+    second: frog_GameBoy_B&W_spritesheet_77
+  - first:
+      213: 1539106805787542146
+    second: frog_GameBoy_B&W_spritesheet_78
+  - first:
+      213: 3262242936120386174
+    second: frog_GameBoy_B&W_spritesheet_79
+  - first:
+      213: 3839104514837549678
+    second: frog_GameBoy_B&W_spritesheet_80
+  - first:
+      213: 776488030070927244
+    second: frog_GameBoy_B&W_spritesheet_81
+  - first:
+      213: -77484565283517685
+    second: frog_GameBoy_B&W_spritesheet_82
+  - first:
+      213: 5008058380028156899
+    second: frog_GameBoy_B&W_spritesheet_83
+  - first:
+      213: 7023659682118128080
+    second: frog_GameBoy_B&W_spritesheet_84
+  - first:
+      213: -6706803178365919320
+    second: frog_GameBoy_B&W_spritesheet_85
+  - first:
+      213: -1049798998873166573
+    second: frog_GameBoy_B&W_spritesheet_86
+  - first:
+      213: 9091522836681711275
+    second: frog_GameBoy_B&W_spritesheet_87
+  - first:
+      213: -4408648580124411186
+    second: frog_GameBoy_B&W_spritesheet_88
+  - first:
+      213: -7858498052396986471
+    second: frog_GameBoy_B&W_spritesheet_89
+  - first:
+      213: 6463513644615561498
+    second: frog_GameBoy_B&W_spritesheet_90
+  - first:
+      213: -4503931055014032459
+    second: frog_GameBoy_B&W_spritesheet_91
+  - first:
+      213: -1261209538590460361
+    second: frog_GameBoy_B&W_spritesheet_92
+  - first:
+      213: -7309496799377676882
+    second: frog_GameBoy_B&W_spritesheet_93
+  - first:
+      213: -1350240926069868119
+    second: frog_GameBoy_B&W_spritesheet_94
+  - first:
+      213: -3892348090793994959
+    second: frog_GameBoy_B&W_spritesheet_95
+  - first:
+      213: -5266352019571848561
+    second: frog_GameBoy_B&W_spritesheet_96
+  - first:
+      213: 4302173528151368954
+    second: frog_GameBoy_B&W_spritesheet_97
+  - first:
+      213: 221879829851479989
+    second: frog_GameBoy_B&W_spritesheet_98
+  - first:
+      213: -2671610733367862692
+    second: frog_GameBoy_B&W_spritesheet_99
+  - first:
+      213: 4522038089648424784
+    second: frog_GameBoy_B&W_spritesheet_100
+  - first:
+      213: -5517614995369758811
+    second: frog_GameBoy_B&W_spritesheet_101
+  - first:
+      213: -7334604101488434061
+    second: frog_GameBoy_B&W_spritesheet_102
+  - first:
+      213: 4091385312194759596
+    second: frog_GameBoy_B&W_spritesheet_103
+  - first:
+      213: -2135453717241480682
+    second: frog_GameBoy_B&W_spritesheet_104
+  - first:
+      213: 7943174438262501063
+    second: frog_GameBoy_B&W_spritesheet_105
+  - first:
+      213: -3644307805985331943
+    second: frog_GameBoy_B&W_spritesheet_106
+  - first:
+      213: 8904478842694742635
+    second: frog_GameBoy_B&W_spritesheet_107
+  - first:
+      213: -4034968150216364643
+    second: frog_GameBoy_B&W_spritesheet_108
+  - first:
+      213: 3425901615313370677
+    second: frog_GameBoy_B&W_spritesheet_109
+  - first:
+      213: -4905669420728197105
+    second: frog_GameBoy_B&W_spritesheet_110
+  - first:
+      213: 1354657071803072839
+    second: frog_GameBoy_B&W_spritesheet_111
+  - first:
+      213: -8092359626695915892
+    second: frog_GameBoy_B&W_spritesheet_112
+  - first:
+      213: -8554230178650037592
+    second: frog_GameBoy_B&W_spritesheet_113
+  - first:
+      213: 1969675730542255740
+    second: frog_GameBoy_B&W_spritesheet_114
+  - first:
+      213: -3597460373818450452
+    second: frog_GameBoy_B&W_spritesheet_115
+  - first:
+      213: -4741338890837226113
+    second: frog_GameBoy_B&W_spritesheet_116
+  - first:
+      213: 4615298411057994784
+    second: frog_GameBoy_B&W_spritesheet_117
+  - first:
+      213: 1921695980025671303
+    second: frog_GameBoy_B&W_spritesheet_118
+  - first:
+      213: -7143672048796655631
+    second: frog_GameBoy_B&W_spritesheet_119
+  - first:
+      213: -994737685294956225
+    second: frog_GameBoy_B&W_spritesheet_120
+  - first:
+      213: -1613091700359081131
+    second: frog_GameBoy_B&W_spritesheet_121
+  - first:
+      213: 3485944977010090944
+    second: frog_GameBoy_B&W_spritesheet_122
+  - first:
+      213: -3309605703358222673
+    second: frog_GameBoy_B&W_spritesheet_123
+  - first:
+      213: -3529547268602144217
+    second: frog_GameBoy_B&W_spritesheet_124
+  - first:
+      213: -8326802215922201679
+    second: frog_GameBoy_B&W_spritesheet_125
+  - first:
+      213: -5045861993799665962
+    second: frog_GameBoy_B&W_spritesheet_126
+  - first:
+      213: -6584980430478688403
+    second: frog_GameBoy_B&W_spritesheet_127
+  - first:
+      213: -7837806870970736899
+    second: frog_GameBoy_B&W_spritesheet_128
+  - first:
+      213: -152933085894647035
+    second: frog_GameBoy_B&W_spritesheet_129
+  - first:
+      213: 6616843654259033826
+    second: frog_GameBoy_B&W_spritesheet_130
+  - first:
+      213: -8466135657219726990
+    second: frog_GameBoy_B&W_spritesheet_131
+  - first:
+      213: 2274364762967022922
+    second: frog_GameBoy_B&W_spritesheet_132
+  - first:
+      213: -565841044234317285
+    second: frog_GameBoy_B&W_spritesheet_133
+  - first:
+      213: 1903821683294085000
+    second: frog_GameBoy_B&W_spritesheet_134
+  - first:
+      213: -2591702210589338735
+    second: frog_GameBoy_B&W_spritesheet_135
+  - first:
+      213: -2799159480722750241
+    second: frog_GameBoy_B&W_spritesheet_136
+  - first:
+      213: -993046825560966137
+    second: frog_GameBoy_B&W_spritesheet_137
+  - first:
+      213: -4429942313415149864
+    second: frog_GameBoy_B&W_spritesheet_138
+  - first:
+      213: 6578271022354493590
+    second: frog_GameBoy_B&W_spritesheet_139
+  - first:
+      213: 1398748705022642289
+    second: frog_GameBoy_B&W_spritesheet_140
+  - first:
+      213: -4399954343949984710
+    second: frog_GameBoy_B&W_spritesheet_141
+  - first:
+      213: 435978757683973007
+    second: frog_GameBoy_B&W_spritesheet_142
+  - first:
+      213: -2529077398834316371
+    second: frog_GameBoy_B&W_spritesheet_143
+  - first:
+      213: -3263915472256872675
+    second: frog_GameBoy_B&W_spritesheet_144
+  - first:
+      213: -4413649346824880646
+    second: frog_GameBoy_B&W_spritesheet_145
+  - first:
+      213: -3828793101304144728
+    second: frog_GameBoy_B&W_spritesheet_146
+  - first:
+      213: -2873114001782949206
+    second: frog_GameBoy_B&W_spritesheet_147
+  - first:
+      213: -3476074766353538419
+    second: frog_GameBoy_B&W_spritesheet_148
+  - first:
+      213: 9206831606791647700
+    second: frog_GameBoy_B&W_spritesheet_149
+  - first:
+      213: 2877103246539287425
+    second: frog_GameBoy_B&W_spritesheet_150
+  - first:
+      213: 3363217714497140486
+    second: frog_GameBoy_B&W_spritesheet_151
+  - first:
+      213: -2623860997532945698
+    second: frog_GameBoy_B&W_spritesheet_152
+  - first:
+      213: -2151471671670445137
+    second: frog_GameBoy_B&W_spritesheet_153
+  - first:
+      213: 3397012908318905619
+    second: frog_GameBoy_B&W_spritesheet_154
+  - first:
+      213: 5489478331256553162
+    second: frog_GameBoy_B&W_spritesheet_155
+  - first:
+      213: -4480979769148858900
+    second: frog_GameBoy_B&W_spritesheet_156
+  - first:
+      213: 8307118334581502234
+    second: frog_GameBoy_B&W_spritesheet_157
+  - first:
+      213: -5308856401494576027
+    second: frog_GameBoy_B&W_spritesheet_158
+  - first:
+      213: 4570169443964873912
+    second: frog_GameBoy_B&W_spritesheet_159
+  - first:
+      213: -868032208264481487
+    second: frog_GameBoy_B&W_spritesheet_160
+  - first:
+      213: -1078981430890547641
+    second: frog_GameBoy_B&W_spritesheet_161
+  - first:
+      213: -8071789523407291746
+    second: frog_GameBoy_B&W_spritesheet_162
+  - first:
+      213: 7774534825273478410
+    second: frog_GameBoy_B&W_spritesheet_163
+  - first:
+      213: 5991781402176092530
+    second: frog_GameBoy_B&W_spritesheet_164
+  - first:
+      213: -2816437211267981409
+    second: frog_GameBoy_B&W_spritesheet_165
+  - first:
+      213: 2185387199865655004
+    second: frog_GameBoy_B&W_spritesheet_166
+  - first:
+      213: -3212672034735478056
+    second: frog_GameBoy_B&W_spritesheet_167
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a2cb85cdfa3cc70800000000000000
+      internalID: 8990222642078034527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3354f93187f0bcde0800000000000000
+      internalID: -1311937858048670413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a0f680869da8b20800000000000000
+      internalID: 3137559131258292736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cb703ad6a161fe0800000000000000
+      internalID: -1218757590968189935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598156e38b2f1d300800000000000000
+      internalID: 275267925381027989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6321d3659ce38a0800000000000000
+      internalID: -6323395454552623406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c30d3334a432bd0800000000000000
+      internalID: -2656197702725911454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896386e64b9686f10800000000000000
+      internalID: 2263175036421027480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a947ff777dd1fb20800000000000000
+      internalID: 3166555518335928744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57dd40116c973d60800000000000000
+      internalID: 7869930814552528730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153335efdeaaa9f40800000000000000
+      internalID: 5736085014560584529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7791b4934bae1aa10800000000000000
+      internalID: 1919072976012777847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804147c06bbc55f70800000000000000
+      internalID: 9175463798590673928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6581e9b93300b2400800000000000000
+      internalID: 300334021804431446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fef5a798bfe0b450800000000000000
+      internalID: 6102641071184281330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 480
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2511cf158fc84d9e0800000000000000
+      internalID: -1597496969654431406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d6df8fe9c9b0f90800000000000000
+      internalID: -6986318190339068574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c863cdcd1a8413460800000000000000
+      internalID: 7219631537683969676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639f8199134169c60800000000000000
+      internalID: 7824463605857319222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f012c61aeb173a00800000000000000
+      internalID: 736087756316479730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f751fe99c05803690800000000000000
+      internalID: -7624447879969565313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ace9189c18d83b0800000000000000
+      internalID: -5508604066741171633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c04dc8a2073d210800000000000000
+      internalID: 1356551240822295612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16958482faf9299e0800000000000000
+      internalID: -1616053741628663455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8156c28e3b9474df0800000000000000
+      internalID: -196107021724130024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48480a1606b404650800000000000000
+      internalID: 6215050363098137732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e105f83ac9553c90800000000000000
+      internalID: -7190742504953282078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4321c7dd151cf000800000000000000
+      internalID: 70954912049079115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01e92353d6a95bd0800000000000000
+      internalID: -2640896279912521460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a35ae65319c48d0800000000000000
+      internalID: -2860752004611491263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10979780a3b47bd0800000000000000
+      internalID: -2633282380053901284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddb866d9f2ffee50800000000000000
+      internalID: 6840953513857039839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bd06dad2a3b8770800000000000000
+      internalID: 8614042680132950801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ab9a7963d17b6d0800000000000000
+      internalID: -2974876908545000926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c3ae0f6fc789300800000000000000
+      internalID: 259094378619485321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2428fa39bda83a0800000000000000
+      internalID: -6662271271390002450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a528387f8c9c3190800000000000000
+      internalID: -7981332299596159576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1688b4c10ea37a10800000000000000
+      internalID: 1906058389926479391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20110675d3aea070800000000000000
+      internalID: 8119607315398725679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21ab876d16181b40800000000000000
+      internalID: 5411099267832717612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ecce7efc728fe20800000000000000
+      internalID: 3384498893871697415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabcb547842555960800000000000000
+      internalID: 7590063218146134958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7305ed50b1b2420800000000000000
+      internalID: 2606206521382549472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4afedc90aa547430800000000000000
+      internalID: 3779745633143814734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec0b63b390b948a0800000000000000
+      internalID: -6320326453620962066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_45
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20acc49596c65f7d0800000000000000
+      internalID: -2885280786535364094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_46
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bffefcbd749c8780800000000000000
+      internalID: -8679399114087137353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_47
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 416
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b28778a5612a9300800000000000000
+      internalID: 259556649029042873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2643940fd0d24ebf0800000000000000
+      internalID: -296062137610455966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_49
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc8a5e30cc12bec0800000000000000
+      internalID: -3552745544036479805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_50
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c609db79c2e66f3b0800000000000000
+      internalID: -5479070758846230420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_51
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b9396689f607c80800000000000000
+      internalID: -8327033010661385438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_52
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092a95298df2f0af0800000000000000
+      internalID: -428070832362118512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_53
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955052827d34b4cb0800000000000000
+      internalID: -4878731179955255975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_54
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e960e862addc10130800000000000000
+      internalID: 3531329919668586142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_55
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd6cbf236a4c3420800000000000000
+      internalID: 2611043673831140796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_56
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9496958be176b6270800000000000000
+      internalID: 8244796924471372105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_57
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2e0f463d9d26cb0800000000000000
+      internalID: -4872092344906620242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_58
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d999b4018b8fa8c40800000000000000
+      internalID: 5515494163099654557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_59
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4391658f11886d0800000000000000
+      internalID: -2988118594466270009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_60
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8798d450e2dc88a10800000000000000
+      internalID: 1912003639359932792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_61
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe233b34bf7eb290800000000000000
+      internalID: -7872714686532997381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_62
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466df30883e1082c0800000000000000
+      internalID: -4431508805313898908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_63
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 384
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b6105d99fdee360800000000000000
+      internalID: 7200938706008632068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd104db0b11a24680800000000000000
+      internalID: -8772271986629672481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_65
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a046e3db0227860800000000000000
+      internalID: 7526113924457171598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_66
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6405ffcc1aad47b90800000000000000
+      internalID: -7244925512068411322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_67
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd8705ecf445820800000000000000
+      internalID: 2906035407092768765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_68
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30192fc546fd0060800000000000000
+      internalID: 6921458982027071547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_69
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c017e5f41f8cab0800000000000000
+      internalID: -4987471264123646971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_70
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffa6dc8f7dfc3660800000000000000
+      internalID: 7367041814736842738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_71
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70c1b5a2e6da3820800000000000000
+      internalID: 2898865579097178234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_72
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c797b3cf4735610800000000000000
+      internalID: 1608758118579797084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_73
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67061b3b3d64843b0800000000000000
+      internalID: -5528090667530493834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_74
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5445f31536bb43ec0800000000000000
+      internalID: -3588036967868181435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_75
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c82bb1171775340800000000000000
+      internalID: 4852471854124928136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_76
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f546bd2afea1ad090800000000000000
+      internalID: -8009059370793212833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_77
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca3842148536fce0800000000000000
+      internalID: -1371850195129058623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_78
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2824a5e3c710c5510800000000000000
+      internalID: 1539106805787542146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_79
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 352
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72ab729aa0d54d20800000000000000
+      internalID: 3262242936120386174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e629d7e373d374530800000000000000
+      internalID: 3839104514837549678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_81
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f68b4dfb3a6ca00800000000000000
+      internalID: 776488030070927244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_82
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b43bac238bceef0800000000000000
+      internalID: -77484565283517685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_83
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb1ff31092308540800000000000000
+      internalID: 5008058380028156899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_84
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d152e7944d097160800000000000000
+      internalID: 7023659682118128080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_85
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afd90f1b06ace2a0800000000000000
+      internalID: -6706803178365919320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_86
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31daa926f5d5e61f0800000000000000
+      internalID: -1049798998873166573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_87
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baed3cbd9d39b2e70800000000000000
+      internalID: 9091522836681711275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_88
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca7722797551d2c0800000000000000
+      internalID: -4408648580124411186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_89
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f47ce48a101f290800000000000000
+      internalID: -7858498052396986471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_90
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1173342a6303b950800000000000000
+      internalID: 6463513644615561498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_91
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbc90d7192de71c0800000000000000
+      internalID: -4503931055014032459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_92
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7363bf85b984f7ee0800000000000000
+      internalID: -1261209538590460361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_93
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea52d3a63637f8a90800000000000000
+      internalID: -7309496799377676882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_94
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a93968180bf24de0800000000000000
+      internalID: -1350240926069868119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_95
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135dd02b80a9bf9c0800000000000000
+      internalID: -3892348090793994959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a42439db82ae6b0800000000000000
+      internalID: -5266352019571848561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_97
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af42d8ba70464bb30800000000000000
+      internalID: 4302173528151368954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_98
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf1f199786441300800000000000000
+      internalID: 221879829851479989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_99
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5adc7b51388cead0800000000000000
+      internalID: -2671610733367862692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_100
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057c74a0fa181ce30800000000000000
+      internalID: 4522038089648424784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_101
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afed91356e7d63b0800000000000000
+      internalID: -5517614995369758811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_102
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374a8aa1e60463a90800000000000000
+      internalID: -7334604101488434061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_103
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab8e9ca34587c830800000000000000
+      internalID: 4091385312194759596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ab88588285d52e0800000000000000
+      internalID: -2135453717241480682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_105
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce699d1113db3e60800000000000000
+      internalID: 7943174438262501063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_106
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915af0cdb51dc6dc0800000000000000
+      internalID: -3644307805985331943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_107
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b623dc85450139b70800000000000000
+      internalID: 8904478842694742635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_108
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9da65678d9e008c0800000000000000
+      internalID: -4034968150216364643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_109
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53eb0303e5f3b8f20800000000000000
+      internalID: 3425901615313370677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_110
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00eff737af8bebb0800000000000000
+      internalID: -4905669420728197105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_111
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7410b45fd65bcc210800000000000000
+      internalID: 1354657071803072839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_112
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86c3107bc922bf80800000000000000
+      internalID: -8092359626695915892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_113
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a263aa89f4494980800000000000000
+      internalID: -8554230178650037592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_114
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7edda124a1b55b10800000000000000
+      internalID: 1969675730542255740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_115
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedd105a9d0431ec0800000000000000
+      internalID: -3597460373818450452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_116
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d07e34661633eb0800000000000000
+      internalID: -4741338890837226113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_117
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c5983b375dc0040800000000000000
+      internalID: 4615298411057994784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_118
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ee9bfef4c3baa10800000000000000
+      internalID: 1921695980025671303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_119
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff9693de149cdc90800000000000000
+      internalID: -7143672048796655631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_120
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31cc47785bf132f0800000000000000
+      internalID: -994737685294956225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_121
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55357f125a52d99e0800000000000000
+      internalID: -1613091700359081131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_122
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c36e3dbc70906030800000000000000
+      internalID: 3485944977010090944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_123
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faee9b8d52be112d0800000000000000
+      internalID: -3309605703358222673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_124
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ad405a577840fc0800000000000000
+      internalID: -3529547268602144217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_125
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb850d7081417c80800000000000000
+      internalID: -8326802215922201679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_126
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d63de1304f79f9b0800000000000000
+      internalID: -5045861993799665962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_127
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 256
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f3b6cef237d94a0800000000000000
+      internalID: -6584980430478688403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe5ca56d248a3390800000000000000
+      internalID: -7837806870970736899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_129
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50368dc2b2ca0edf0800000000000000
+      internalID: -152933085894647035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_130
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6486afe30c3db50800000000000000
+      internalID: 6616843654259033826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_131
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271662ba97e328a80800000000000000
+      internalID: -8466135657219726990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_132
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d905aa3ba209f10800000000000000
+      internalID: 2274364762967022922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_133
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12d317719ab528f0800000000000000
+      internalID: -565841044234317285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_134
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f1e6cebbbbb6a10800000000000000
+      internalID: 1903821683294085000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_135
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1935a36229c680cd0800000000000000
+      internalID: -2591702210589338735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_136
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd48ad968436729d0800000000000000
+      internalID: -2799159480722750241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_137
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cfb1d6c2df732f0800000000000000
+      internalID: -993046825560966137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_138
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6fa61dfeea582c0800000000000000
+      internalID: -4429942313415149864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_139
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6907fa344a6ba4b50800000000000000
+      internalID: 6578271022354493590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_140
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17889ec498a596310800000000000000
+      internalID: 1398748705022642289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_141
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c9cec06d830f2c0800000000000000
+      internalID: -4399954343949984710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_142
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b8e55ce58ec0600800000000000000
+      internalID: 435978757683973007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabf2016189e6ecd0800000000000000
+      internalID: -2529077398834316371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_144
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f4a33cb2e34b2d0800000000000000
+      internalID: -3263915472256872675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_145
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd3e57bd419fb2c0800000000000000
+      internalID: -4413649346824880646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_146
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acdc4ec5f46ddac0800000000000000
+      internalID: -3828793101304144728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_147
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaab68ca906a028d0800000000000000
+      internalID: -2873114001782949206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_148
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d826cc2ca6082cfc0800000000000000
+      internalID: -3476074766353538419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_149
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1b7a5019c35cf70800000000000000
+      internalID: 9206831606791647700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_150
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18be810c8268de720800000000000000
+      internalID: 2877103246539287425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_151
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60737e631bc8cae20800000000000000
+      internalID: 3363217714497140486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_152
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2fb06135c269bd0800000000000000
+      internalID: -2623860997532945698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_153
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab64c1e9ef6422e0800000000000000
+      internalID: -2151471671670445137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_154
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315d3c1fd3d942f20800000000000000
+      internalID: 3397012908318905619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_155
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace30c0357b8e2c40800000000000000
+      internalID: 5489478331256553162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_156
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced9b2624ac50d1c0800000000000000
+      internalID: -4480979769148858900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_157
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a117ddfbc10d84370800000000000000
+      internalID: 8307118334581502234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_158
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5647b59fa372356b0800000000000000
+      internalID: -5308856401494576027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_159
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bceede35e08c6f30800000000000000
+      internalID: 4570169443964873912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_160
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1353ccc3e4124f3f0800000000000000
+      internalID: -868032208264481487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_161
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746b684fa10b601f0800000000000000
+      internalID: -1078981430890547641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_162
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ab693d13e3bff80800000000000000
+      internalID: -8071789523407291746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_163
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d445a7b32b4eb60800000000000000
+      internalID: 7774534825273478410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_164
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2797f708075172350800000000000000
+      internalID: 5991781402176092530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_165
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f1e2a47410ae8d0800000000000000
+      internalID: -2816437211267981409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_166
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde8da0641e045e10800000000000000
+      internalID: 2185387199865655004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frog_GameBoy_B&W_spritesheet_167
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47, y: 0.19}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8daa2cd4ecb4a63d0800000000000000
+      internalID: -3212672034735478056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 91975fd1120115f449ae8af7b5f875eb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4699999988079071,"y":0.1899999976158142},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      frog_GameBoy_B&W_spritesheet_0: 8990222642078034527
+      frog_GameBoy_B&W_spritesheet_1: -1311937858048670413
+      frog_GameBoy_B&W_spritesheet_10: 5736085014560584529
+      frog_GameBoy_B&W_spritesheet_100: 4522038089648424784
+      frog_GameBoy_B&W_spritesheet_101: -5517614995369758811
+      frog_GameBoy_B&W_spritesheet_102: -7334604101488434061
+      frog_GameBoy_B&W_spritesheet_103: 4091385312194759596
+      frog_GameBoy_B&W_spritesheet_104: -2135453717241480682
+      frog_GameBoy_B&W_spritesheet_105: 7943174438262501063
+      frog_GameBoy_B&W_spritesheet_106: -3644307805985331943
+      frog_GameBoy_B&W_spritesheet_107: 8904478842694742635
+      frog_GameBoy_B&W_spritesheet_108: -4034968150216364643
+      frog_GameBoy_B&W_spritesheet_109: 3425901615313370677
+      frog_GameBoy_B&W_spritesheet_11: 1919072976012777847
+      frog_GameBoy_B&W_spritesheet_110: -4905669420728197105
+      frog_GameBoy_B&W_spritesheet_111: 1354657071803072839
+      frog_GameBoy_B&W_spritesheet_112: -8092359626695915892
+      frog_GameBoy_B&W_spritesheet_113: -8554230178650037592
+      frog_GameBoy_B&W_spritesheet_114: 1969675730542255740
+      frog_GameBoy_B&W_spritesheet_115: -3597460373818450452
+      frog_GameBoy_B&W_spritesheet_116: -4741338890837226113
+      frog_GameBoy_B&W_spritesheet_117: 4615298411057994784
+      frog_GameBoy_B&W_spritesheet_118: 1921695980025671303
+      frog_GameBoy_B&W_spritesheet_119: -7143672048796655631
+      frog_GameBoy_B&W_spritesheet_12: 9175463798590673928
+      frog_GameBoy_B&W_spritesheet_120: -994737685294956225
+      frog_GameBoy_B&W_spritesheet_121: -1613091700359081131
+      frog_GameBoy_B&W_spritesheet_122: 3485944977010090944
+      frog_GameBoy_B&W_spritesheet_123: -3309605703358222673
+      frog_GameBoy_B&W_spritesheet_124: -3529547268602144217
+      frog_GameBoy_B&W_spritesheet_125: -8326802215922201679
+      frog_GameBoy_B&W_spritesheet_126: -5045861993799665962
+      frog_GameBoy_B&W_spritesheet_127: -6584980430478688403
+      frog_GameBoy_B&W_spritesheet_128: -7837806870970736899
+      frog_GameBoy_B&W_spritesheet_129: -152933085894647035
+      frog_GameBoy_B&W_spritesheet_13: 300334021804431446
+      frog_GameBoy_B&W_spritesheet_130: 6616843654259033826
+      frog_GameBoy_B&W_spritesheet_131: -8466135657219726990
+      frog_GameBoy_B&W_spritesheet_132: 2274364762967022922
+      frog_GameBoy_B&W_spritesheet_133: -565841044234317285
+      frog_GameBoy_B&W_spritesheet_134: 1903821683294085000
+      frog_GameBoy_B&W_spritesheet_135: -2591702210589338735
+      frog_GameBoy_B&W_spritesheet_136: -2799159480722750241
+      frog_GameBoy_B&W_spritesheet_137: -993046825560966137
+      frog_GameBoy_B&W_spritesheet_138: -4429942313415149864
+      frog_GameBoy_B&W_spritesheet_139: 6578271022354493590
+      frog_GameBoy_B&W_spritesheet_14: 6102641071184281330
+      frog_GameBoy_B&W_spritesheet_140: 1398748705022642289
+      frog_GameBoy_B&W_spritesheet_141: -4399954343949984710
+      frog_GameBoy_B&W_spritesheet_142: 435978757683973007
+      frog_GameBoy_B&W_spritesheet_143: -2529077398834316371
+      frog_GameBoy_B&W_spritesheet_144: -3263915472256872675
+      frog_GameBoy_B&W_spritesheet_145: -4413649346824880646
+      frog_GameBoy_B&W_spritesheet_146: -3828793101304144728
+      frog_GameBoy_B&W_spritesheet_147: -2873114001782949206
+      frog_GameBoy_B&W_spritesheet_148: -3476074766353538419
+      frog_GameBoy_B&W_spritesheet_149: 9206831606791647700
+      frog_GameBoy_B&W_spritesheet_15: -1597496969654431406
+      frog_GameBoy_B&W_spritesheet_150: 2877103246539287425
+      frog_GameBoy_B&W_spritesheet_151: 3363217714497140486
+      frog_GameBoy_B&W_spritesheet_152: -2623860997532945698
+      frog_GameBoy_B&W_spritesheet_153: -2151471671670445137
+      frog_GameBoy_B&W_spritesheet_154: 3397012908318905619
+      frog_GameBoy_B&W_spritesheet_155: 5489478331256553162
+      frog_GameBoy_B&W_spritesheet_156: -4480979769148858900
+      frog_GameBoy_B&W_spritesheet_157: 8307118334581502234
+      frog_GameBoy_B&W_spritesheet_158: -5308856401494576027
+      frog_GameBoy_B&W_spritesheet_159: 4570169443964873912
+      frog_GameBoy_B&W_spritesheet_16: -6986318190339068574
+      frog_GameBoy_B&W_spritesheet_160: -868032208264481487
+      frog_GameBoy_B&W_spritesheet_161: -1078981430890547641
+      frog_GameBoy_B&W_spritesheet_162: -8071789523407291746
+      frog_GameBoy_B&W_spritesheet_163: 7774534825273478410
+      frog_GameBoy_B&W_spritesheet_164: 5991781402176092530
+      frog_GameBoy_B&W_spritesheet_165: -2816437211267981409
+      frog_GameBoy_B&W_spritesheet_166: 2185387199865655004
+      frog_GameBoy_B&W_spritesheet_167: -3212672034735478056
+      frog_GameBoy_B&W_spritesheet_17: 7219631537683969676
+      frog_GameBoy_B&W_spritesheet_18: 7824463605857319222
+      frog_GameBoy_B&W_spritesheet_19: 736087756316479730
+      frog_GameBoy_B&W_spritesheet_2: 3137559131258292736
+      frog_GameBoy_B&W_spritesheet_20: -7624447879969565313
+      frog_GameBoy_B&W_spritesheet_21: -5508604066741171633
+      frog_GameBoy_B&W_spritesheet_22: 1356551240822295612
+      frog_GameBoy_B&W_spritesheet_23: -1616053741628663455
+      frog_GameBoy_B&W_spritesheet_24: -196107021724130024
+      frog_GameBoy_B&W_spritesheet_25: 6215050363098137732
+      frog_GameBoy_B&W_spritesheet_26: -7190742504953282078
+      frog_GameBoy_B&W_spritesheet_27: 70954912049079115
+      frog_GameBoy_B&W_spritesheet_28: -2640896279912521460
+      frog_GameBoy_B&W_spritesheet_29: -2860752004611491263
+      frog_GameBoy_B&W_spritesheet_3: -1218757590968189935
+      frog_GameBoy_B&W_spritesheet_30: -2633282380053901284
+      frog_GameBoy_B&W_spritesheet_31: 6840953513857039839
+      frog_GameBoy_B&W_spritesheet_32: 8614042680132950801
+      frog_GameBoy_B&W_spritesheet_33: -2974876908545000926
+      frog_GameBoy_B&W_spritesheet_34: 259094378619485321
+      frog_GameBoy_B&W_spritesheet_35: -6662271271390002450
+      frog_GameBoy_B&W_spritesheet_36: -7981332299596159576
+      frog_GameBoy_B&W_spritesheet_37: 1906058389926479391
+      frog_GameBoy_B&W_spritesheet_38: 8119607315398725679
+      frog_GameBoy_B&W_spritesheet_39: 5411099267832717612
+      frog_GameBoy_B&W_spritesheet_4: 275267925381027989
+      frog_GameBoy_B&W_spritesheet_40: 3384498893871697415
+      frog_GameBoy_B&W_spritesheet_41: 7590063218146134958
+      frog_GameBoy_B&W_spritesheet_42: 2606206521382549472
+      frog_GameBoy_B&W_spritesheet_43: 3779745633143814734
+      frog_GameBoy_B&W_spritesheet_44: -6320326453620962066
+      frog_GameBoy_B&W_spritesheet_45: -2885280786535364094
+      frog_GameBoy_B&W_spritesheet_46: -8679399114087137353
+      frog_GameBoy_B&W_spritesheet_47: 259556649029042873
+      frog_GameBoy_B&W_spritesheet_48: -296062137610455966
+      frog_GameBoy_B&W_spritesheet_49: -3552745544036479805
+      frog_GameBoy_B&W_spritesheet_5: -6323395454552623406
+      frog_GameBoy_B&W_spritesheet_50: -5479070758846230420
+      frog_GameBoy_B&W_spritesheet_51: -8327033010661385438
+      frog_GameBoy_B&W_spritesheet_52: -428070832362118512
+      frog_GameBoy_B&W_spritesheet_53: -4878731179955255975
+      frog_GameBoy_B&W_spritesheet_54: 3531329919668586142
+      frog_GameBoy_B&W_spritesheet_55: 2611043673831140796
+      frog_GameBoy_B&W_spritesheet_56: 8244796924471372105
+      frog_GameBoy_B&W_spritesheet_57: -4872092344906620242
+      frog_GameBoy_B&W_spritesheet_58: 5515494163099654557
+      frog_GameBoy_B&W_spritesheet_59: -2988118594466270009
+      frog_GameBoy_B&W_spritesheet_6: -2656197702725911454
+      frog_GameBoy_B&W_spritesheet_60: 1912003639359932792
+      frog_GameBoy_B&W_spritesheet_61: -7872714686532997381
+      frog_GameBoy_B&W_spritesheet_62: -4431508805313898908
+      frog_GameBoy_B&W_spritesheet_63: 7200938706008632068
+      frog_GameBoy_B&W_spritesheet_64: -8772271986629672481
+      frog_GameBoy_B&W_spritesheet_65: 7526113924457171598
+      frog_GameBoy_B&W_spritesheet_66: -7244925512068411322
+      frog_GameBoy_B&W_spritesheet_67: 2906035407092768765
+      frog_GameBoy_B&W_spritesheet_68: 6921458982027071547
+      frog_GameBoy_B&W_spritesheet_69: -4987471264123646971
+      frog_GameBoy_B&W_spritesheet_7: 2263175036421027480
+      frog_GameBoy_B&W_spritesheet_70: 7367041814736842738
+      frog_GameBoy_B&W_spritesheet_71: 2898865579097178234
+      frog_GameBoy_B&W_spritesheet_72: 1608758118579797084
+      frog_GameBoy_B&W_spritesheet_73: -5528090667530493834
+      frog_GameBoy_B&W_spritesheet_74: -3588036967868181435
+      frog_GameBoy_B&W_spritesheet_75: 4852471854124928136
+      frog_GameBoy_B&W_spritesheet_76: -8009059370793212833
+      frog_GameBoy_B&W_spritesheet_77: -1371850195129058623
+      frog_GameBoy_B&W_spritesheet_78: 1539106805787542146
+      frog_GameBoy_B&W_spritesheet_79: 3262242936120386174
+      frog_GameBoy_B&W_spritesheet_8: 3166555518335928744
+      frog_GameBoy_B&W_spritesheet_80: 3839104514837549678
+      frog_GameBoy_B&W_spritesheet_81: 776488030070927244
+      frog_GameBoy_B&W_spritesheet_82: -77484565283517685
+      frog_GameBoy_B&W_spritesheet_83: 5008058380028156899
+      frog_GameBoy_B&W_spritesheet_84: 7023659682118128080
+      frog_GameBoy_B&W_spritesheet_85: -6706803178365919320
+      frog_GameBoy_B&W_spritesheet_86: -1049798998873166573
+      frog_GameBoy_B&W_spritesheet_87: 9091522836681711275
+      frog_GameBoy_B&W_spritesheet_88: -4408648580124411186
+      frog_GameBoy_B&W_spritesheet_89: -7858498052396986471
+      frog_GameBoy_B&W_spritesheet_9: 7869930814552528730
+      frog_GameBoy_B&W_spritesheet_90: 6463513644615561498
+      frog_GameBoy_B&W_spritesheet_91: -4503931055014032459
+      frog_GameBoy_B&W_spritesheet_92: -1261209538590460361
+      frog_GameBoy_B&W_spritesheet_93: -7309496799377676882
+      frog_GameBoy_B&W_spritesheet_94: -1350240926069868119
+      frog_GameBoy_B&W_spritesheet_95: -3892348090793994959
+      frog_GameBoy_B&W_spritesheet_96: -5266352019571848561
+      frog_GameBoy_B&W_spritesheet_97: 4302173528151368954
+      frog_GameBoy_B&W_spritesheet_98: 221879829851479989
+      frog_GameBoy_B&W_spritesheet_99: -2671610733367862692
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

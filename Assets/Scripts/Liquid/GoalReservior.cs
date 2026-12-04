@@ -83,6 +83,7 @@ public class GoalReservoir : MonoBehaviour
         GameObject drop = other.gameObject;
 
         inside.Add(drop);
+        Sfx.Play("splash", 0.4f, 0.2f, 0.15f);
 
         WaterContamination contamination =
             drop.GetComponent<WaterContamination>();
