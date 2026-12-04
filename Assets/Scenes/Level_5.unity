@@ -264871,14 +264871,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelHint
   steps:
-  - instructionText: Select the bOOOmB ball (click it below or press 3).
-    uiCardTextMatch: bOOOmB
+  - instructionText: Select the Firebelly frog (click it below or press 3).
+    uiCardTextMatch: Firebelly
     hotkeyNumber: 3
     worldHighlight: {fileID: 0}
     gateObject: {fileID: 0}
     advanceOn: 0
-  - instructionText: Shoot bOOOmB into the middle column and click anywhere to explode
-      it when it reaches the bottom!
+  - instructionText: Shoot the Firebelly frog into the middle column and click anywhere
+      to explode it when it reaches the bottom!
     uiCardTextMatch: 
     hotkeyNumber: 0
     worldHighlight: {fileID: 126533778}
@@ -264889,7 +264889,7 @@ MonoBehaviour:
     hotkeyNumber: 0
     worldHighlight: {fileID: 0}
     gateObject: {fileID: 0}
-    advanceOn: 1
+    advanceOn: 4
   outlineColor: {r: 1, g: 0.9, b: 0.1, a: 1}
   outlineThickness: 0.08
   pulseSpeed: 5
