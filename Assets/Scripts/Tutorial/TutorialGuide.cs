@@ -317,7 +317,7 @@ public class TutorialGuide : MonoBehaviour
                 {
                     // Launched in one quick flick: count the shot, and teach cancelling after it returns.
                     if (lastPull >= aimDistance) { cancelPending = true; GoTo(Page.Shoot); OnShotLaunched(); }
-                    else SetHint("Too soft! Drag the bird further back before you let go.");
+                    else SetHint("Too soft! Drag the frog further back before you let go.");
                 }
                 break;
 
@@ -354,7 +354,7 @@ public class TutorialGuide : MonoBehaviour
         // The shot counts even if the level is restarted mid-flight.
         savedPage = (int)(cancelPending ? Page.Cancel : Page.MudExplain);
         titleText.text = "Nice shot!";
-        bodyText.text = "Watch your bird fly. It comes back to the pillar when it stops.";
+        bodyText.text = "Watch your frog fly. It hops back to the pillar when it stops.";
         SetHint("");
         backButton.SetActive(false);
     }
@@ -370,7 +370,7 @@ public class TutorialGuide : MonoBehaviour
         if (ResetKeyPressed())
         {
             if (pulledBack || holdForCancel) CancelAimedShot();
-            else SetHint("Drag the bird back first, then press R.");
+            else SetHint("Drag the frog back first, then press R.");
             return;
         }
 
@@ -399,7 +399,7 @@ public class TutorialGuide : MonoBehaviour
         {
             GoTo(Page.Shoot);
             titleText.text = "Cancelled!";
-            bodyText.text = "The bird is back on the slingshot and no shot was used. Now drag back again and let go to launch it for real.";
+            bodyText.text = "The frog is back on the slingshot and no shot was used. Now drag back again and let go to launch it for real.";
         }
     }
 
@@ -519,8 +519,8 @@ public class TutorialGuide : MonoBehaviour
                     body = "This short tutorial teaches you how to play. Use <b>Next</b> and <b>Back</b> to move between steps.";
                     break;
                 case Page.Bird:
-                    title = "Meet your bird";
-                    body = "The <b>white ball</b> on the stone pillar is your bird. You launch it like a slingshot.";
+                    title = "Meet your frog";
+                    body = "The little <b>frog</b> on the stone pillar is your hero. You launch it with a slingshot.";
                     break;
                 case Page.Goal:
                     title = "Your goal";
@@ -532,31 +532,31 @@ public class TutorialGuide : MonoBehaviour
                     break;
                 case Page.Controls:
                     title = "Restart & Menu";
-                    body = "If too much water spills out of the level, you lose. Press <b>Restart</b> to try again, or <b>Menu</b> to leave. Press <b>R</b> to call your bird back.";
+                    body = "If too much water spills out of the level, you lose. Press <b>Restart</b> to try again, or <b>Menu</b> to leave. Press <b>R</b> to call your frog back.";
                     break;
                 case Page.Snakes:
                     title = "Beware of snakes";
-                    body = "Snakes patrol some levels. If your bird touches one, the shot ends and the bird comes back. Time your shot to fly past.";
+                    body = "Snakes patrol some levels, and they love frogs! If your frog touches one, the shot ends and the frog hops back. Time your shot to fly past.";
                     break;
                 case Page.Aim:
                     title = "Try it: aim";
-                    body = "Click and hold on the bird, then drag it back. The line shows where it will fly.";
+                    body = "Click and hold on the frog, then drag it back. The line shows where it will fly.";
                     break;
                 case Page.Cancel:
                     title = "Try it: cancel";
-                    body = "Changed your mind? While the bird is pulled back, press <b>R</b> to put it back on the slingshot. No shot is used.";
+                    body = "Changed your mind? While the frog is pulled back, press <b>R</b> to put it back on the slingshot. No shot is used.";
                     break;
                 case Page.Shoot:
                     title = "Now launch it!";
-                    body = "Drag back and let go to launch. The bird flies the opposite way you pulled. Pull further for a stronger shot.";
+                    body = "Drag back and let go to launch. The frog flies the opposite way you pulled. Pull further for a stronger shot.";
                     break;
                 case Page.MudExplain:
                     title = "Mud and rock";
-                    body = "Brown <b>mud</b> is soft: your bird digs a tunnel through it and keeps flying. Grey <b>rock</b> can't be dug.";
+                    body = "Brown <b>mud</b> is soft: your frog digs a tunnel through it and keeps flying. Grey <b>rock</b> can't be dug.";
                     break;
                 case Page.MudPractice:
                     title = "Try it: dig";
-                    body = "Launch the bird into the brown mud to dig a tunnel.";
+                    body = "Launch the frog into the brown mud to dig a tunnel.";
                     break;
                 case Page.Objective:
                     title = "Fill the basin";
@@ -607,7 +607,7 @@ public class TutorialGuide : MonoBehaviour
             switch (page)
             {
                 case Page.Bird:
-                    targets.Add(new Target { circle = true, center = bird, size = birdBox, label = "Your bird" });
+                    targets.Add(new Target { circle = true, center = bird, size = birdBox, label = "Your frog" });
                     break;
                 case Page.Goal:
                     targets.Add(Box(waterArea, "Water"));
